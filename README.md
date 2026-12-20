@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/arXiv-2612.25968-B31B1B?style=flat-square" alt="arXiv">
   </a>
   <a href="https://myeongchun.github.io/LENS/">
-    <img src="https://img.shields.io/badge/Website-0F766E?style=flat-square" alt="Project">
+    <img src="https://img.shields.io/badge/Project-0F766E?style=flat-square" alt="Project">
   </a>
 </p>
 
