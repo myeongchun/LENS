@@ -5,12 +5,14 @@
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WSDM-2027-2563eb?style=flat-square" alt="WSDM 2027">
+  <a href="https://wsdm-conference.org/2027/">
+    <img src="https://img.shields.io/badge/WSDM-2027-2563EB?style=flat-square" alt="WSDM 2027">
+  </a>
   <a href="https://arxiv.org/abs/2612.25968">
-    <img src="https://img.shields.io/badge/arXiv-2612.25968-B31B1B?style=flat-square" alt="arXiv">
+    <img src="https://img.shields.io/badge/arXiv-2612.25968-B31B1B?style=flat-square" alt="arXiv Paper">
   </a>
   <a href="https://myeongchun.github.io/LENS/">
-    <img src="https://img.shields.io/badge/Project-0F766E?style=flat-square" alt="Project">
+    <img src="https://img.shields.io/badge/Project-Website-0F766E?style=flat-square" alt="Project Website">
   </a>
 </p>
 
